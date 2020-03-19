@@ -38,13 +38,13 @@
 
 ## Noun-Verb Analysis
 * Potential Classes
-** User
+* * User
 1. Admin
 2. Prep Cook
 3. Line Cook
-** Category
+* * Category
 1. Items collection
-**Item
+* *Item
 1. Name
 2. Par
 3. Actual
