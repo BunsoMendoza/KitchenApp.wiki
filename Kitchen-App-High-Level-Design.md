@@ -8,14 +8,13 @@ This is an app for a kitchen where you can record your inventory so you can see 
 **Line Cooks**
 
    * Will use at the end of their shift to record the things they went through and to see if they need to start having more products prepped before service.
-**Prep Cooks**
+### Prep Cooks
 
    * Will use to see what they need to prepare for the day, as well as see what is high priority.
-**Chefs**
+### Chefs
 
    * To keep track of what the cooks have been doing on a day to day basis. To see how much product is being sold and figure out what they need to buy more of. Also will help them have better ideas for menu changes.
-**Food Truck Cooks**
-
+### Food Truck Cooks
   * Will do what the Cooks and Chefs do.
 
 ## Use Cases
@@ -27,30 +26,30 @@ This is an app for a kitchen where you can record your inventory so you can see 
 
    * Enter amount of things they have
    * The app will let them know if they are low on something
-**Line Cook at the end of shift**
+### Line Cook at the end of shift
 
    * Enter new amount of each item to see how much they went through
    * Displays what they need the prep cook to do the next morning
-**Prep Cook at the start of shift**
+### Prep Cook at the start of shift
 
    * Opens app and they should see what they need to make and the priority of the item
-**Prep Cook at the end the shift**
+### Prep Cook at the end the shift
 
    * Enter the new amount of all items
    * All should be past par
-**Chef for inventory**
+### Chef for inventory
 
    * Checks on what the cooks have been doing
    * See if there are any trends to change how the prep works or if something should be taken off or added to menu
-**Chef add item or delete item**
+### Chef add item or delete item
 
    * If prep needs to be changed the chef will take items off and add new ones
-**Food Truck Cooks**
+### Food Truck Cooks
 
    * Use before shift and after shift to see what they need to buy
 
 ## Noun-Verb Analysis
-**Potential Classes**
+### Potential Classes
 
   * User
       1. Admin
@@ -63,7 +62,7 @@ This is an app for a kitchen where you can record your inventory so you can see 
       2. Par
       3. Actual
       4. Unit of Measurement
-**Potential Methods**
+### Potential Methods
 
    * Add Item
    * Create Category
