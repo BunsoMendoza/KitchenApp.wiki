@@ -44,7 +44,7 @@
 3. Line Cook
 * * Category
 1. Items collection
-* *Item
+* * Item
 1. Name
 2. Par
 3. Actual
