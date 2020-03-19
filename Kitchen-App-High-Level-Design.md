@@ -13,10 +13,10 @@ This is an app for a kitchen where you can record your inventory so you can see 
 ### Food Truck Cooks
   * Will do what the Cooks and Chefs do.
 ## Use Cases
-**Home Cook keeps track of whole meals**
+### Home Cook keeps track of whole meals
    * After they eat one they put the actual number to one less
    * Once below their par. less than 3 the app will let them know they need to cook more
-**Line Cook at the start of shift**
+### Line Cook at the start of shift 
    * Enter amount of things they have
    * The app will let them know if they are low on something
 ### Line Cook at the end of shift
