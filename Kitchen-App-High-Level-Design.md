@@ -3,7 +3,7 @@
 
 ## Actors
 * Home Cooks Who Meal Prep 
-``*  For the home meal prepper that needs to keep track of how much product they have and to find out when they need to cook more or buy more food.
+``  For the home meal prepper that needs to keep track of how much product they have and to find out when they need to cook more or buy more food.
 * Line Cooks
  1. Will use at the end of their shift to record the things they went through and to see if they need to start having more products prepped before service.
 * Prep Cooks
